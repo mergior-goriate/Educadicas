@@ -1,0 +1,5 @@
+# Flask app rendered to static HTML at build time.
+# Netlify installs requirements.txt before running the command.
+[build]
+  command = "python build_static.py"
+  publish = "dist"
